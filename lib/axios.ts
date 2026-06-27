@@ -20,7 +20,6 @@ axiosClient.interceptors.request.use((config) => {
   if (payloadToken) {
     config.headers["Authorization"] = `JWT ${payloadToken}`;
   }
-
   return config;
 });
 

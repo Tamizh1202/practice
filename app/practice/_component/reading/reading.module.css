@@ -1,0 +1,159 @@
+.main {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.mainContainer {
+    padding: 0px clamp(45px, 8vw, 115px) 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.head {
+    display: flex;
+    flex-direction: column;
+    color: #101820;
+    gap: 10px;
+}
+
+.Italic {
+    font-family: var(--font-awesome-serif);
+}
+
+.head h1 {
+    font-size: 40px;
+    font-family: var(--font-pretendard);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.content p {
+    font-size: 16px;
+    color: #4E4E4E99;
+
+}
+
+.header h1 {
+    font-size: 40px;
+    font-family: var(--font-pretendard);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.head p {
+    font-size: 16px;
+    color: #4E4E4E;
+    width: 20%;
+    line-height: 1.4;
+}
+
+.body {
+    display: flex;
+    flex-direction: row;
+    width: fit-content;
+    gap: 15px;
+
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foot p {
+    width: 70%;
+    color: black;
+}
+
+.blue {
+    color: rgb(67, 67, 243)
+}
+
+.emblaViewport {
+    display: none;
+}
+
+.header img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.mid {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+    .mainContainer {
+        padding: 0px 20px 60px;
+        gap: 40px;
+    }
+
+    .head h1 {
+        font-size: 28px;
+    }
+
+    .head p {
+        width: 80%;
+        font-size: 18px;
+        line-height: 1.1;
+    }
+
+    /* hide desktop row */
+    .body {
+        display: none;
+    }
+
+    /* show embla */
+    .emblaViewport {
+        display: block;
+        overflow: hidden;
+        width: 100%;
+    }
+
+    .emblaContainer {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .emblaSlide {
+        flex: 0 0 100%;
+        min-width: 0;
+        padding-right: 15px;
+    }
+
+    .emblaSlide .header img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        border:1px solid #E6E8E9;
+    }
+
+    .foot p {
+        width: 100%;
+    }
+
+    .content {
+        border: 1px solid #D4D6D6;
+        border-radius: 10px;
+        padding: 16px;
+    }
+
+    .label {
+        background-color: #E6E8E9;
+        color:black;
+    }
+
+}

@@ -4,6 +4,7 @@ import Shop from "@/components/Home/Shop/Shop";
 import Menu from "@/components/Home/Explore/Menu";
 import Exploreabout from "@/components/Home/Exploreabout/Exploreabout";
 import Stories from "@/components/Home/Stories/Stories";
+
 export default function Page() {
   return (
     <>

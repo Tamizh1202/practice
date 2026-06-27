@@ -60,9 +60,9 @@ export default async function RootLayout({
           <AuthProvider>
             <CartProvider>
               <WishlistProvider>
-                <Navbar categories={categories} />
+                {/* <Navbar categories={categories} /> */}
                 <main>{children}</main>
-                <Footer categories={categories} />
+                {/* <Footer categories={categories} /> */}
                 {/* 3. CartSideBar is now inside both providers */}
                 <CartSideBar />
               </WishlistProvider>
